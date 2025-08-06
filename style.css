@@ -1,0 +1,58 @@
+
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+    background: #ffffff10;
+    backdrop-filter: blur(10px);
+    text-align: center;
+    padding: 30px;
+    border-radius: 20px;
+    width: 320px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid white;
+    margin-bottom: 15px;
+}
+
+h1 {
+    
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;        /* کوچک‌تر و مینیمال‌تر */
+  font-weight: 400;       /* سبک‌تر از قبل */
+  color: #fff;            /* سفید */
+  margin-top: 8px;        /* نزدیک‌تر به عکس */
+
+  text-align: center;
+
+      
+}
+
+}
+
+p {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 28px;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #00c6ff;
+}
